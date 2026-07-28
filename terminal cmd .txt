@@ -1,0 +1,18 @@
+cd "C:\Users\ADMIN\OneDrive\Desktop\google apprentice project\AI-Powered Code Review Assistant\ai-code-reviewer-project"
+npm run dev
+
+
+
+# Navigate to backend
+cd "C:\Users\ADMIN\OneDrive\Desktop\google apprentice project\AI-Powered Code Review Assistant\ai-code-reviewer-project\backend"
+
+# Activate virtual environment
+.\venv\Scripts\Activate
+
+# Start the backend
+uvicorn main:app --reload --host 0.0.0.0 --port 8000
+
+
+Open http://localhost:3000 in your browser
+
+The frontend will connect to the backend at http://localhost:8000
